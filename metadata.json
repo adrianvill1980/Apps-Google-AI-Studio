@@ -1,0 +1,5 @@
+{
+  "name": "Generador de Tarjetas de Pintura",
+  "description": "Una aplicación para crear y exportar tarjetas de extendido de pintura en formato PDF A4, permitiendo gestionar hasta 4 tarjetas simultáneamente.",
+  "requestFramePermissions": []
+}
